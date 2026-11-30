@@ -19,14 +19,11 @@ class MyData {
             data = nullptr;
         }
         int& at(int i) { 
-            if(i < 0 || i >= sizeof(data)/sizeof(data[0])) { 
-                throw std::out_of_range("Index out of range");
-            }
             return data[i];
         }
 };
 
-int main(int argc, char* argv[]) { 
+int main() { 
     MyData d1(5);
     MyData d2 = d1;
     d2.at(3) = 999;
